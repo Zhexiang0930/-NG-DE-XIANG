@@ -13,5 +13,5 @@
 - 有興趣：資料分析、後端開發
 
 ## 📫 聯絡我
-- Email：你的信箱
+- Email：ngdexiang0930@outlook.com
 - LinkedIn：（之後補上）
